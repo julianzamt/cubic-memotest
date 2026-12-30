@@ -8,10 +8,10 @@ const Footer = () => {
         <div className="footer__container">
             <section>
                 <span >©2021 Julián Zamt</span>
-                <a href="https://github.com/julizamt" rel="noreferrer" target="_blank" >
+                <a href="https://github.com/julianzamt" rel="noreferrer" target="_blank" >
                     <GitHubIcon className="footer__icons grow" />
                 </a>
-                <a href="https://www.linkedin.com/in/julian-zamtlejfer-1520205a/" rel="noreferrer" target="_blank" >
+                <a href="https://www.linkedin.com/in/julian-zamtlejfer/" rel="noreferrer" target="_blank" >
                     <LinkedInIcon className="footer__icons grow" />
                 </a>
                 <a href="https://twitter.com/julianzamt" rel="noreferrer" target="_blank" >

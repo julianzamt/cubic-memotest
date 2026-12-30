@@ -47,10 +47,10 @@ function AboutModal(props) {
 
                 <div className="about__text">julizamt@gmail.com</div>
                 <div className="about__text">
-                    <a href="https://github.com/julizamt" rel="noreferrer" target="_blank" >
+                    <a href="https://github.com/julianzamt" rel="noreferrer" target="_blank" >
                         <GitHubIcon className="footer__icons grow" />
                     </a>
-                    <a href="https://www.linkedin.com/in/julian-zamtlejfer-1520205a/" rel="noreferrer" target="_blank" >
+                    <a href="https://www.linkedin.com/in/julian-zamtlejfer/" rel="noreferrer" target="_blank" >
                         <LinkedInIcon className="footer__icons grow" />
                     </a>
                     <a href="https://twitter.com/julianzamt" rel="noreferrer" target="_blank" >
