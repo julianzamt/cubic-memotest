@@ -12,7 +12,7 @@ const Cube = (props) => {
     const { tries, setTries } = props
 
     // Sort cards on game start with helper
-    const [cubeCards] = useState(sortCubeCards())
+    const [cubeCards] = useState(sortCubeCards)
 
     // Each card flip state
     const [frontFlip, setFrontFlip] = useState(false)
@@ -30,6 +30,8 @@ const Cube = (props) => {
     const handleClick = (e) => {
         const eventCard = e.target.getAttribute("card") // Position
         const face = e.target.getAttribute("face") // Image
+        // A double click on one card must not count as a pair
+        if (currentFaces.includes(face)) return
         switch (face) {
             case "front":
                 setFrontFlip(true)

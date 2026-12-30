@@ -69,7 +69,7 @@ const GlobalState = (props) => {
                     username: username,
                     score: score
                 })
-                    .then(rankingRef.orderBy("score", "desc").limit(10).get()
+                    .then(() => rankingRef.orderBy("score", "desc").limit(10).get()
                         .then((querySnapshot) => {
                             const ranking = querySnapshot.docs.map((item, index) =>
                                 <HighScore

@@ -23,7 +23,7 @@ const Bonus = (props) => {
                 username: context.username,
                 score: (context.score + totalBonusPoints)
             })
-                .then(rankingRef.orderBy("score", "desc").limit(10).get()
+                .then(() => rankingRef.orderBy("score", "desc").limit(10).get()
                     .then((querySnapshot) => {
                         const ranking = querySnapshot.docs.map((item, index) =>
                             <HighScore

@@ -1,4 +1,5 @@
 import { roll } from "./roll"
+import { shuffle } from "./shuffle"
 import francella_1 from "../img/francellas/francella-1.jpg"
 import francella_2 from "../img/francellas/francella-2.png"
 import francella_3 from "../img/francellas/francella-3.png"
@@ -52,10 +53,7 @@ function sortCubeCards() {
     }
     // Duplicate them 
     cubeCards = cubeCards.concat(cubeCards)
-    // Random Sort
-    // TODO - ver Fishes-Yates Algorithm (https://medium.com/@nitinpatel_20236/how-to-shuffle-correctly-shuffle-an-array-in-javascript-15ea3f84bfb)
-    cubeCards.sort(() => Math.random() - 0.5)
-    return cubeCards
+    return shuffle(cubeCards)
 }
 
 export { sortCubeCards }
